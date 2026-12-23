@@ -186,5 +186,203 @@
     "origin": "project-original",
     "license": "MIT",
     "note": "디스크 기반 B+트리로 SQL 엔진을 구현 글의 썸네일. 100만 행 실행 시간 실측 그래프."
+  },
+  {
+    "file": "assets/insert-time-by-cause.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100만 행을 넣자 드러난 INSERT의 두 가지 결함 글의 그림."
+  },
+  {
+    "file": "assets/insert-stack-samples.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100만 행을 넣자 드러난 INSERT의 두 가지 결함 글의 그림."
+  },
+  {
+    "file": "assets/insert-lock-chain-code.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100만 행을 넣자 드러난 INSERT의 두 가지 결함 글의 그림."
+  },
+  {
+    "file": "assets/insert-lock-release-code.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100만 행을 넣자 드러난 INSERT의 두 가지 결함 글의 그림."
+  },
+  {
+    "file": "assets/insert-find-page-before-code.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100만 행을 넣자 드러난 INSERT의 두 가지 결함 글의 그림."
+  },
+  {
+    "file": "assets/insert-growing-lists.gif",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100만 행을 넣자 드러난 INSERT의 두 가지 결함 글의 그림."
+  },
+  {
+    "file": "assets/insert-free-slot-hint-code.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100만 행을 넣자 드러난 INSERT의 두 가지 결함 글의 그림."
+  },
+  {
+    "file": "assets/insert-speedup-depends-on-rows.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100만 행을 넣자 드러난 INSERT의 두 가지 결함 글의 그림."
+  },
+  {
+    "file": "assets/race-slot-row-overlap.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100건이 모두 성공했는데 COUNT는 97이었습니다 글의 그림."
+  },
+  {
+    "file": "assets/race-link-before-code.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100건이 모두 성공했는데 COUNT는 97이었습니다 글의 그림."
+  },
+  {
+    "file": "assets/race-orphan-page.gif",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100건이 모두 성공했는데 COUNT는 97이었습니다 글의 그림."
+  },
+  {
+    "file": "assets/race-insert-before-code.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100건이 모두 성공했는데 COUNT는 97이었습니다 글의 그림."
+  },
+  {
+    "file": "assets/race-lost-rows-3-9-14.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100건이 모두 성공했는데 COUNT는 97이었습니다 글의 그림."
+  },
+  {
+    "file": "assets/race-recheck-code.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100건이 모두 성공했는데 COUNT는 97이었습니다 글의 그림."
+  },
+  {
+    "file": "assets/race-mismatch-by-fix.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100건이 모두 성공했는데 COUNT는 97이었습니다 글의 그림."
+  },
+  {
+    "file": "assets/race-hang-by-version.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100건이 모두 성공했는데 COUNT는 97이었습니다 글의 그림."
+  },
+  {
+    "file": "assets/race-tail-read-twice-code.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100건이 모두 성공했는데 COUNT는 97이었습니다 글의 그림."
+  },
+  {
+    "file": "assets/race-tail-read-once-code.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100건이 모두 성공했는데 COUNT는 97이었습니다 글의 그림."
+  },
+  {
+    "file": "assets/partial-sql-cut-position.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "일부만 처리하고 성공이라고 답하던 SQL 엔진 글의 그림."
+  },
+  {
+    "file": "assets/partial-delete-without-where.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "일부만 처리하고 성공이라고 답하던 SQL 엔진 글의 그림."
+  },
+  {
+    "file": "assets/partial-parse-copy-code.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "일부만 처리하고 성공이라고 답하던 SQL 엔진 글의 그림."
+  },
+  {
+    "file": "assets/partial-parse-reject-code.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "일부만 처리하고 성공이라고 답하던 SQL 엔진 글의 그림."
+  },
+  {
+    "file": "assets/partial-blank-value-in-result.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "일부만 처리하고 성공이라고 답하던 SQL 엔진 글의 그림."
+  },
+  {
+    "file": "assets/partial-buffer-grow-before-code.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "일부만 처리하고 성공이라고 답하던 SQL 엔진 글의 그림."
+  },
+  {
+    "file": "assets/partial-buffer-capacity-mismatch.gif",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "일부만 처리하고 성공이라고 답하던 SQL 엔진 글의 그림."
+  },
+  {
+    "file": "assets/partial-buffer-overflow-asan.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "일부만 처리하고 성공이라고 답하던 SQL 엔진 글의 그림."
+  },
+  {
+    "file": "assets/partial-buffer-grow-after-code.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "일부만 처리하고 성공이라고 답하던 SQL 엔진 글의 그림."
+  },
+  {
+    "file": "assets/partial-buffer-take-code.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "일부만 처리하고 성공이라고 답하던 SQL 엔진 글의 그림."
+  },
+  {
+    "file": "assets/partial-allocation-failure-cases.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "일부만 처리하고 성공이라고 답하던 SQL 엔진 글의 그림."
+  },
+  {
+    "file": "assets/partial-http-response-cut.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "일부만 처리하고 성공이라고 답하던 SQL 엔진 글의 그림."
+  },
+  {
+    "file": "assets/insert-quadratic-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100만 행을 넣자 드러난 INSERT의 두 가지 결함 글의 썸네일."
+  },
+  {
+    "file": "assets/concurrent-insert-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100건이 모두 성공했는데 COUNT는 97이었습니다 글의 썸네일."
+  },
+  {
+    "file": "assets/partial-sql-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "일부만 처리하고 성공이라고 답하던 SQL 엔진 글의 썸네일."
   }
 ]
