@@ -28,8 +28,8 @@
 .app-landing-action:hover { text-decoration: none; background: var(--color-control-hover); }
 .app-landing-social a:active { color: var(--color-prose-link-active); }
 .app-landing-action:active { color: var(--color-control-active-ink); background: var(--color-landing-action-pressed); }
-.app-landing-features { padding-bottom: 0; background: var(--color-feature-canvas); }
-.app-landing-collage { width: var(--spacing-collage-crop); margin-left: var(--spacing-collage-outset); }
+.app-landing-interviews { background: var(--color-canvas); }
+.app-landing-collage { max-width: var(--container-body-width); margin-inline: auto; }
 .app-landing-collage img { display: block; width: 100%; }
 .app-landing-newsletter { background: var(--color-ui-card); }
 .app-landing-newsletter .app-caption { text-align: center; }
