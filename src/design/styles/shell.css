@@ -35,7 +35,8 @@
 @media (max-width: breakpoint(nav-compact)) { .app-nav { font-size: var(--text-nav-text); } }
 @media (max-width: breakpoint(nav-narrow)) {
   .app-nav { font-size: var(--text-tiny-text); }
-  .app-nav-item { margin-inline: var(--spacing-underline); }
+  .app-footer-bar { column-gap: var(--spacing-gap-xs); }
+  .app-footer-links { gap: var(--spacing-gap-xs); }
 }
 @media (max-width: breakpoint(nav-compact)) {
   .app-header { height: calc(var(--spacing-header) - (var(--text-nav-desktop-text) - var(--text-nav-text)) / 2); }
