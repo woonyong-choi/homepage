@@ -13,7 +13,6 @@
 }
 
 .app-table {
-  min-width: max-content;
   border-collapse: separate;
   border-spacing: 0;
   border: 0;
@@ -36,7 +35,7 @@
 
 .app-table > :last-child > tr:last-child > :is(th, td) { border-bottom: 0; }
 .app-table th { font-weight: var(--font-weight-bold); }
-.app-table :is(th, td) code { white-space: pre-wrap; overflow-wrap: anywhere; }
+.app-table :is(th, td) code { white-space: pre-wrap; overflow-wrap: break-word; }
 .app-table .is-center { text-align: center; }
 .app-table .is-right { text-align: right; }
 .app-table caption {
@@ -46,3 +45,7 @@
   font-weight: var(--font-weight-semibold);
 }
 
+@media (max-width: breakpoint(feature-split)) {
+  .app-table { min-width: max-content; }
+  .app-table :is(th, td) { max-width: calc(var(--container-body-width) / 3); }
+}
