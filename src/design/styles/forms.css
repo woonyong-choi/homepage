@@ -1,6 +1,6 @@
 .app-newsletter { width: var(--container-form); max-width: 100%; margin: 0 auto calc(var(--text-landing-review-font) * var(--leading-feature-body-line)); font-size: var(--text-landing-review-font); line-height: var(--leading-feature-line); text-align: center; }
 .app-newsletter .app-input { margin-bottom: var(--spacing-underline); }
-.app-newsletter-note { margin: var(--spacing-landing-panel-gap) 0; font-size: var(--text-landing-newsletter-note); text-align: left; color: var(--color-control-muted); }
+.app-newsletter-note { margin: var(--spacing-landing-panel-gap) 0; font-size: var(--text-landing-newsletter-note); text-align: center; word-break: keep-all; overflow-wrap: anywhere; text-wrap: balance; color: var(--color-control-muted); }
 .app-newsletter-note a { color: inherit; text-decoration: underline; }
 .app-newsletter button { margin-bottom: var(--spacing-newsletter-button-margin); padding: var(--component-newsletter-button-padding); font-size: var(--text-newsletter-button-font); font-weight: var(--font-weight-bold); line-height: var(--leading-newsletter-button-line); color: var(--color-button-primary-ink); background: var(--color-button-primary); border: var(--border-width-thin) solid transparent; border-radius: var(--radius-newsletter-button-radius); }
 .app-newsletter button:hover { background: var(--color-button-primary-hover); box-shadow: var(--shadow-action-shadow); text-decoration: none; }
@@ -26,4 +26,8 @@
 .app-input-field { position: relative; }
 .app-input-icon { position: absolute; top: 50%; left: var(--spacing-gap-xs); width: var(--spacing-icon); transform: translateY(-50%); }
 .app-input-field:has(> .app-input.is-large) > .app-input-icon { width: var(--spacing-search-icon-size); }
+@media (max-width: breakpoint(nav-narrow)) {
+  .app-input.is-large { padding: var(--component-article-search-padding); font-size: var(--text-article-search-font); }
+  .app-input-field:has(> .app-input.is-large) > .app-input-icon { width: var(--spacing-icon); }
+}
 .app-input-field > .app-input:not(.is-medium, .is-large) { padding-left: calc(var(--spacing-gap-xs) * 2 + var(--spacing-icon)); }
