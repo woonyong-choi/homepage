@@ -186,5 +186,491 @@
     "origin": "project-original",
     "license": "MIT",
     "note": "디스크 기반 B+트리로 SQL 엔진을 구현 글의 썸네일. 100만 행 실행 시간 실측 그래프."
+  },
+  {
+    "file": "assets/insert-time-by-cause.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100만 행을 넣자 드러난 INSERT의 두 가지 결함 글의 그림."
+  },
+  {
+    "file": "assets/insert-growing-lists.gif",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100만 행을 넣자 드러난 INSERT의 두 가지 결함 글의 그림."
+  },
+  {
+    "file": "assets/insert-speedup-depends-on-rows.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100만 행을 넣자 드러난 INSERT의 두 가지 결함 글의 그림."
+  },
+  {
+    "file": "assets/race-slot-row-overlap.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100건이 모두 성공했는데 COUNT는 97이었습니다 글의 그림."
+  },
+  {
+    "file": "assets/race-orphan-page.gif",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100건이 모두 성공했는데 COUNT는 97이었습니다 글의 그림."
+  },
+  {
+    "file": "assets/partial-sql-cut-position.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "일부만 처리하고 성공이라고 답하던 SQL 엔진 글의 그림."
+  },
+  {
+    "file": "assets/partial-buffer-capacity-mismatch.gif",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "일부만 처리하고 성공이라고 답하던 SQL 엔진 글의 그림."
+  },
+  {
+    "file": "assets/insert-quadratic-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100만 행을 넣자 드러난 INSERT의 두 가지 결함 글의 썸네일."
+  },
+  {
+    "file": "assets/concurrent-insert-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "100건이 모두 성공했는데 COUNT는 97이었습니다 글의 썸네일."
+  },
+  {
+    "file": "assets/partial-sql-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "일부만 처리하고 성공이라고 답하던 SQL 엔진 글의 썸네일."
+  },
+  {
+    "file": "assets/approval-event-loop-wait.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'실패 횟수가 늘 1이던 이유와 두 번 승인되던 배포' 글의 그림."
+  },
+  {
+    "file": "assets/attempt-counter-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'실패 횟수가 늘 1이던 이유와 두 번 승인되던 배포' 글의 그림."
+  },
+  {
+    "file": "assets/attempt-transaction-boundary.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'실패 횟수가 늘 1이던 이유와 두 번 승인되던 배포' 글의 그림."
+  },
+  {
+    "file": "assets/avl-height-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'시험을 모두 통과해도 AVL 트리라는 증거가 아니었던 이유' 글의 그림."
+  },
+  {
+    "file": "assets/avl-same-answer.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'시험을 모두 통과해도 AVL 트리라는 증거가 아니었던 이유' 글의 그림."
+  },
+  {
+    "file": "assets/bptree-tests-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'오름차순 삽입만 하던 B+트리 시험이 놓친 결함' 글의 그림."
+  },
+  {
+    "file": "assets/bptree-tests-paths.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'오름차순 삽입만 하던 B+트리 시험이 놓친 결함' 글의 그림."
+  },
+  {
+    "file": "assets/budget-groupby-memory.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'해제보다 먼저 예산을 돌려주면 깨지는 메모리 상한' 글의 그림."
+  },
+  {
+    "file": "assets/budget-order-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'해제보다 먼저 예산을 돌려주면 깨지는 메모리 상한' 글의 그림."
+  },
+  {
+    "file": "assets/budget-order-timeline.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'해제보다 먼저 예산을 돌려주면 깨지는 메모리 상한' 글의 그림."
+  },
+  {
+    "file": "assets/checksum-once-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'조회 시간의 84%를 쓰던 체크섬을 한 번만 검사하기' 글의 그림."
+  },
+  {
+    "file": "assets/checksum-once-path.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'조회 시간의 84%를 쓰던 체크섬을 한 번만 검사하기' 글의 그림."
+  },
+  {
+    "file": "assets/checksum-once-table-size.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'조회 시간의 84%를 쓰던 체크섬을 한 번만 검사하기' 글의 그림."
+  },
+  {
+    "file": "assets/fsync-evidence-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'fsync를 한 번으로 줄이고 잃어버린 정보' 글의 그림."
+  },
+  {
+    "file": "assets/fsync-two-histories.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'fsync를 한 번으로 줄이고 잃어버린 정보' 글의 그림."
+  },
+  {
+    "file": "assets/fsync-write-order.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'fsync를 한 번으로 줄이고 잃어버린 정보' 글의 그림."
+  },
+  {
+    "file": "assets/gateway-oom-claim-check.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'메모리 한도를 8배로 올려도 재시작한 게이트웨이' 글의 그림."
+  },
+  {
+    "file": "assets/gateway-oom-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'메모리 한도를 8배로 올려도 재시작한 게이트웨이' 글의 그림."
+  },
+  {
+    "file": "assets/gateway-oom-loop.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'메모리 한도를 8배로 올려도 재시작한 게이트웨이' 글의 그림."
+  },
+  {
+    "file": "assets/incident-flow-per-window.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'수집 100건에서 장애 이벤트 95건이 나온 이유' 글의 그림."
+  },
+  {
+    "file": "assets/k8s-hourly-fixed-cost.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'Kubernetes 장애 도구를 클라우드에서 3주 만에 내린 이유' 글의 그림."
+  },
+  {
+    "file": "assets/k8s-project-timeline.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'Kubernetes 장애 도구를 클라우드에서 3주 만에 내린 이유' 글의 그림."
+  },
+  {
+    "file": "assets/k8s-three-shapes.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'Kubernetes 장애 도구를 클라우드에서 3주 만에 내린 이유' 글의 그림."
+  },
+  {
+    "file": "assets/kubernetes-cost-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'Kubernetes 장애 도구를 클라우드에서 3주 만에 내린 이유' 글의 그림."
+  },
+  {
+    "file": "assets/malloc-heap-after-two.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'AVL 할당기가 연결 리스트에 이용률 66.6% 대 99.2%로 진 이유' 글의 그림."
+  },
+  {
+    "file": "assets/malloc-utilization-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'AVL 할당기가 연결 리스트에 이용률 66.6% 대 99.2%로 진 이유' 글의 그림."
+  },
+  {
+    "file": "assets/mproc-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'여러 프로세스가 같은 DB 파일에 쓰게 만들기' 글의 그림."
+  },
+  {
+    "file": "assets/mproc-lock-split.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'여러 프로세스가 같은 DB 파일에 쓰게 만들기' 글의 그림."
+  },
+  {
+    "file": "assets/mproc-writer-starvation.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'여러 프로세스가 같은 DB 파일에 쓰게 만들기' 글의 그림."
+  },
+  {
+    "file": "assets/nats-recovery-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'노드를 바꾼 뒤 NATS JetStream이 복구되지 않은 이유' 글의 그림."
+  },
+  {
+    "file": "assets/nats-recovery-pod-slots.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'노드를 바꾼 뒤 NATS JetStream이 복구되지 않은 이유' 글의 그림."
+  },
+  {
+    "file": "assets/orphan-dangling-root.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'고아 프로세스의 기록은 누가 해제하는가' 글의 그림."
+  },
+  {
+    "file": "assets/orphan-ownership-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'고아 프로세스의 기록은 누가 해제하는가' 글의 그림."
+  },
+  {
+    "file": "assets/outbox-lease-timeline.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'발행 담당을 나눈 outbox에 남은 주인 없는 이벤트' 글의 그림."
+  },
+  {
+    "file": "assets/outbox-orphan-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'발행 담당을 나눈 outbox에 남은 주인 없는 이벤트' 글의 그림."
+  },
+  {
+    "file": "assets/outbox-owner-gap.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'발행 담당을 나눈 outbox에 남은 주인 없는 이벤트' 글의 그림."
+  },
+  {
+    "file": "assets/page-reuse-copies.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'5천 행을 넣자 152MiB 늘어난 DB 파일과 페이지 재사용 시점' 글의 그림."
+  },
+  {
+    "file": "assets/page-reuse-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'5천 행을 넣자 152MiB 늘어난 DB 파일과 페이지 재사용 시점' 글의 그림."
+  },
+  {
+    "file": "assets/page-reuse-states.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'5천 행을 넣자 152MiB 늘어난 DB 파일과 페이지 재사용 시점' 글의 그림."
+  },
+  {
+    "file": "assets/pintos-mlfqs-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'시험 141개를 모두 통과한 커널에 스케줄러가 비어 있던 이유' 글의 그림."
+  },
+  {
+    "file": "assets/pintos-mlfqs-nice-ticks.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'시험 141개를 모두 통과한 커널에 스케줄러가 비어 있던 이유' 글의 그림."
+  },
+  {
+    "file": "assets/postgres-disk-full-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'PostgreSQL 디스크를 두 번 채운 세 가지 원인' 글의 그림."
+  },
+  {
+    "file": "assets/postgres-disk-full-limit-position.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'PostgreSQL 디스크를 두 번 채운 세 가지 원인' 글의 그림."
+  },
+  {
+    "file": "assets/proxy-exit-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'접속이 몰리면 프로세스 전체가 종료되던 HTTP 프록시' 글의 그림."
+  },
+  {
+    "file": "assets/proxy-fd-budget.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'접속이 몰리면 프로세스 전체가 종료되던 HTTP 프록시' 글의 그림."
+  },
+  {
+    "file": "assets/proxy-pool-stairs.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'접속이 몰리면 프로세스 전체가 종료되던 HTTP 프록시' 글의 그림."
+  },
+  {
+    "file": "assets/react-stale-index-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'b만 남겼는데 a가 남은 화면: 옛 인덱스를 쓰던 reconciler' 글의 그림."
+  },
+  {
+    "file": "assets/react-stale-index-steps.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'b만 남겼는데 a가 남은 화면: 옛 인덱스를 쓰던 reconciler' 글의 그림."
+  },
+  {
+    "file": "assets/recovery-commit-sequence.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'WAL을 연결했다가 하루 만에 다시 제거한 이유' 글의 그림."
+  },
+  {
+    "file": "assets/recovery-fallback-reuse.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'WAL을 연결했다가 하루 만에 다시 제거한 이유' 글의 그림."
+  },
+  {
+    "file": "assets/recovery-open-time-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'WAL을 연결했다가 하루 만에 다시 제거한 이유' 글의 그림."
+  },
+  {
+    "file": "assets/redis-aof-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'메모리 상한으로 퇴출한 키가 재시작하면 되살아나는 AOF' 글의 그림."
+  },
+  {
+    "file": "assets/redis-aof-record-order.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'메모리 상한으로 퇴출한 키가 재시작하면 되살아나는 AOF' 글의 그림."
+  },
+  {
+    "file": "assets/redis-denominator-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'실행하지 못한 요청을 빼고 나온 '4,020회, 오류 0건'' 글의 그림."
+  },
+  {
+    "file": "assets/redis-denominator-rows.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'실행하지 못한 요청을 빼고 나온 '4,020회, 오류 0건'' 글의 그림."
+  },
+  {
+    "file": "assets/redis-memory-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'키 하나를 바꿀 때마다 전체 키의 크기를 다시 세던 저장소' 글의 그림."
+  },
+  {
+    "file": "assets/redis-memory-recount.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'키 하나를 바꿀 때마다 전체 키의 크기를 다시 세던 저장소' 글의 그림."
+  },
+  {
+    "file": "assets/rejected-opt-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'9배 빨라진 복제 함수를 되돌린 이유' 글의 그림."
+  },
+  {
+    "file": "assets/rejected-opt-ratio-intervals.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'9배 빨라진 복제 함수를 되돌린 이유' 글의 그림."
+  },
+  {
+    "file": "assets/rejected-opt-text-range.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'9배 빨라진 복제 함수를 되돌린 이유' 글의 그림."
+  },
+  {
+    "file": "assets/sqldiff-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'PostgreSQL이 꺼져 있어도 통과하던 SQL 비교 시험' 글의 그림."
+  },
+  {
+    "file": "assets/sqldiff-judge-flow.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'PostgreSQL이 꺼져 있어도 통과하던 SQL 비교 시험' 글의 그림."
+  },
+  {
+    "file": "assets/sqlite-bench-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'SQLite와의 비교를 세 번 잘못 잰 이유' 글의 그림."
+  },
+  {
+    "file": "assets/sqlite-bench-reopen.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'SQLite와의 비교를 세 번 잘못 잰 이유' 글의 그림."
+  },
+  {
+    "file": "assets/sqlite-bench-rss-inherit.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'SQLite와의 비교를 세 번 잘못 잰 이유' 글의 그림."
+  },
+  {
+    "file": "assets/stale-mark-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'대기 표시를 남기고 끝난 쓰기가 읽기를 30초씩 막은 이유' 글의 그림."
+  },
+  {
+    "file": "assets/stale-mark-two-writers.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'대기 표시를 남기고 끝난 쓰기가 읽기를 30초씩 막은 이유' 글의 그림."
+  },
+  {
+    "file": "assets/stale-warning-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'수집 100건에서 장애 이벤트 95건이 나온 이유' 글의 그림."
+  },
+  {
+    "file": "assets/stale-warning-window.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'수집 100건에서 장애 이벤트 95건이 나온 이유' 글의 그림."
+  },
+  {
+    "file": "assets/varchar-page-overflow.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'VARCHAR(32)의 마지막 글자가 사라진 이유와 가변 길이 행' 글의 그림."
+  },
+  {
+    "file": "assets/varchar-storage-cover.png",
+    "origin": "project-original",
+    "license": "MIT",
+    "note": "'VARCHAR(32)의 마지막 글자가 사라진 이유와 가변 길이 행' 글의 그림."
   }
 ]
