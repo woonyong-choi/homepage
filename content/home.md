@@ -16,6 +16,18 @@ sections:
       title: 최우녕 인터뷰
     action:
       label: 프로젝트 영상 보기
+  - id: projects
+    type: projects
+    enabled: true
+    items:
+      - title: 직접 만든 SQL 엔진
+        description: SQL의 해석부터 B+트리 탐색, 페이지 단위 파일 입출력과 메모리 관리까지 연결한 작은 SQL 엔진을 설계하고 구현했습니다.
+        link:
+          label: 글 읽기
+          href: /blog/disk-bplus-tree-sql-engine/
+        image:
+          src: /assets/sql-postgresql-execution-flow.gif
+          alt: SQL 문장이 파서와 계획, 실행을 거쳐 저장 접근까지 이어지는 흐름도
   - source: pages/tech.md
   - source: interviews/index.md
   - id: contact
