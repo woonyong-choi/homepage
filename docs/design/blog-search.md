@@ -70,4 +70,4 @@
 
 ## 모양
 
-카드 배치, 그림 비율, 말줄임, 호버·초점, 좁은 화면 배치는 `src/design/ui/`의 `BlogCard`, `TagFilter`, `TagList`와 `src/design/styles/`가 정한다. 바꿀 위치는 [디자인 시스템](styles.md)에 있다.
+카드의 제목과 요약은 각각 두 줄까지 보이고 넘치면 말줄임한다. 카드 배치, 그림 비율, 말줄임, 호버·초점, 좁은 화면 배치는 `src/design/ui/`의 `BlogCard`, `TagFilter`, `TagList`와 `src/design/styles/`가 정한다. 바꿀 위치는 [디자인 시스템](styles.md)에 있다.
